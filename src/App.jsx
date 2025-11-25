@@ -13,10 +13,12 @@ function App() {
 
   return (
     <>
-    <NavBar/>
-    <SideBar/>
-    <MainContent/>
-    <Footer/>
+      <div className='elements' >
+        <NavBar/>
+        <SideBar/>
+        <MainContent/>
+        <Footer/>
+      </div>
     </>
   )
 }
